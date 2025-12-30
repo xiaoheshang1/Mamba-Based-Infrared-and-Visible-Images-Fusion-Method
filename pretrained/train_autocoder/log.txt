@@ -1,0 +1,4 @@
+[2025-04-17 12:08:43] Epoch 0  - Loss_pixel: 16.7192  - Loss_ssim: 0.1926  - total_Loss: 16.9117
+[2025-04-17 14:53:21] Epoch 1  - Loss_pixel: 27.8191  - Loss_ssim: 0.2448  - total_Loss: 28.0639
+[2025-04-17 17:37:45] Epoch 2  - Loss_pixel: 16.1921  - Loss_ssim: 0.1728  - total_Loss: 16.3649
+[2025-04-17 20:22:57] Epoch 3  - Loss_pixel: 186.7634  - Loss_ssim: 0.2659  - total_Loss: 187.0293

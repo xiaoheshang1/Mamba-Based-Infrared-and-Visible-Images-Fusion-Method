@@ -1,0 +1,12 @@
+[2025-04-15 22:34:31] Epoch 0  - Loss_pixel: 0.0075  - Loss_ssim: 3.2510  - total_Loss: 0.0400
+[2025-04-16 01:19:26] Epoch 1  - Loss_pixel: 0.0015  - Loss_ssim: 0.2797  - total_Loss: 0.0043
+[2025-04-16 04:04:04] Epoch 2  - Loss_pixel: 0.0010  - Loss_ssim: 0.1296  - total_Loss: 0.0023
+[2025-04-16 06:48:18] Epoch 3  - Loss_pixel: 0.0085  - Loss_ssim: 3.8809  - total_Loss: 0.0473
+[2025-04-16 09:33:04] Epoch 4  - Loss_pixel: 0.0011  - Loss_ssim: 0.5127  - total_Loss: 0.0062
+[2025-04-16 12:57:04] Epoch 5  - Loss_pixel: 0.0196  - Loss_ssim: 0.0875  - total_Loss: 0.1071
+[2025-04-16 15:43:12] Epoch 6  - Loss_pixel: 0.0065  - Loss_ssim: 0.0380  - total_Loss: 0.0446
+[2025-04-16 18:28:35] Epoch 7  - Loss_pixel: 0.0058  - Loss_ssim: -0.0097  - total_Loss: -0.0039
+[2025-04-16 23:27:16] Epoch 8  - Loss_pixel: 17.3246  - Loss_ssim: 1.0107  - total_Loss: 18.3353
+[2025-04-17 02:11:58] Epoch 9  - Loss_pixel: 17.6276  - Loss_ssim: 0.8721  - total_Loss: 18.4996
+[2025-04-17 04:56:00] Epoch 10  - Loss_pixel: 13.1886  - Loss_ssim: 0.9845  - total_Loss: 14.1732
+[2025-04-17 07:40:14] Epoch 11  - Loss_pixel: 31217.2773  - Loss_ssim: 98.9878  - total_Loss: 31316.2656
